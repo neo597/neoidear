@@ -3,6 +3,9 @@ firebase_credentials.json
 *-firebase-adminsdk-*.json
 neonatosclamptesis-*-firebase-adminsdk-*.json
 
+# Archivos con credenciales/secrets
+Nuevo Documento de texto.txt
+
 # Python
 __pycache__/
 *.py[cod]
