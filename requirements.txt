@@ -1,3 +1,10 @@
 fastapi
 uvicorn[standard]
+earsegmentationai
+python-multipart
+pillow
+firebase-admin
+requests
+opencv-python-headless
+numpy
 
